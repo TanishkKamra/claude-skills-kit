@@ -168,6 +168,7 @@ Read `reference/playbook.md` before Phase 2 and before delegating to any child. 
 | standup | Consolidating work across branches. For status or a daily summary, summarise PROGRESS.md instead. |
 | build | Only when the user says "autopilot"; still passes the four hard gates. |
 | build-and-release | Only when the user says "autopilot" through release; four hard gates plus a yes before merge and release. |
+| ponytail-task-to-pr | Only when the user names it or asks to take one task (text, ticket or open PR link) all the way to a reviewed PR; four hard gates, never merges. |
 
 Rules: Done = plan only: stop after the plan and show it. Size = Unknown: investigate before planning. Ask before pushing or opening a PR.
 
@@ -206,11 +207,13 @@ Not bundled: use the installed versions (see sources below).
 - `standup`
 - `build`
 - `build-and-release`
+- `ponytail-task-to-pr`
 
 
 ## Safety overrides
 These rules apply to these children whether they come bundled or installed:
 - `build-and-release`: stop before merging the PR and before releasing; each needs a fresh yes.
+- `ponytail-task-to-pr`: run only when the user names it or asks for a full task-to-PR run; get a fresh yes before the first push and PR, then one per review round before posting, pushing or resolving; never merge.
 
 
 ## Where child skills come from
@@ -221,3 +224,4 @@ If a child is neither installed nor bundled, show the user its install line and 
 | claude-mem plugin | `make-plan`, `do`, `handoff`, `standup`, `build`, `build-and-release` | `/plugin marketplace add thedotmack/claude-mem` then `/plugin install claude-mem@thedotmack` |
 | Superpowers (obra) | `writing-plans`, `using-git-worktrees`, `subagent-driven-development`, `dispatching-parallel-agents`, `executing-plans`, `test-driven-development`, `finishing-a-development-branch` | `/plugin marketplace add obra/superpowers-marketplace` then `/plugin install superpowers@superpowers-marketplace` |
 | feature-dev plugin (Anthropic marketplace) | `feature-dev` | `/plugin install feature-dev@claude-plugins-official` |
+| ponytail plugin | `ponytail-task-to-pr` | `/plugin marketplace add DietrichGebert/ponytail` then `/plugin install ponytail@ponytail` |
