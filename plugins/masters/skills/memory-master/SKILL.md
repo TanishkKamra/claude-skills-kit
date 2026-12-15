@@ -127,7 +127,7 @@ Unless Text only, show the visuals listed under **Visual aids** following `refer
 8. `Format` | Delivered as? | Chat · Markdown file · HTML / web page · Recurring on a schedule
 
 **Round 3**
-9. `Source` | Where to look? | claude-mem memory · Session transcripts · Screen history (screenpipe) · All of them
+9. `Source` | Where to look? | claude-mem memory · Session transcripts · Screen history (screenpipe) · GBrain notes · All of them
 10. `Privacy` | Reports can include prompt text and project names. | Keep it on this computer · Strip prompts, keep counts · Fine to share
 
 Effort comes first and Change level follows the protocol (Phase 1). Skip any question Recon or the user's message already answered; *(detect)* marks the ones most likely to be found automatically. At Quick, ask at most one round of these questions and default the rest.
@@ -162,10 +162,12 @@ Read `reference/playbook.md` before Phase 2 and before delegating to any child. 
 | claude-md-improver | Capturing lessons into CLAUDE.md. |
 | caveman-learn | Capturing lessons in caveman format. |
 | how-it-works | Explaining how claude-mem works. |
+| set-mode | Only on explicit request: sets claude-mem's observation mode for one project by writing its `.claude-mem.json`; other projects keep the global mode. |
 | ccs-align · cloud-sync · mode-creator · screenpipe | Only on explicit request. cloud-sync uploads memory to a paid cloud and screenpipe reads screen history: warn first. |
 | backup-setup | Local claude-mem database snapshots: set up, status, restore. Restore overwrites the live database: confirm first. |
 | codex-setup | Only on explicit request: checks that claude-mem captures and recalls memory in Codex Desktop. Needs claude-mem installed in Codex. |
 | year-in-review-2026 | The user's personal 2026 recap (year in review) as a local HTML page with shareable cards. Totals only by default; add saved titles only if asked. |
+| gbrain | Only on explicit request: imports the user's GBrain pages into claude-mem (project `gbrain`), then searches them with mem-search. Preview first; `--apply` costs one model call per page: confirm the count. |
 | diagnosing-superpowers | Only when superpowers skills are not triggering. |
 | owner-goals | The user's own priorities and open asks, with dated quotes, from prompts they typed. |
 | request-progress | Progress per request, linked to owner goals (run owner-goals first). |
@@ -216,6 +218,8 @@ Not bundled: use the installed versions (see sources below).
 - `request-progress`
 - `codex-setup`
 - `year-in-review-2026`
+- `gbrain`
+- `set-mode`
 
 
 ## Safety overrides
@@ -228,7 +232,7 @@ If a child is neither installed nor bundled, show the user its install line and 
 
 | Source | Children | Install |
 |---|---|---|
-| claude-mem plugin | `mem-search`, `knowledge-agent`, `timeline-report`, `weekly-digests`, `standup`, `agent-cost-report`, `ccs-align`, `cloud-sync`, `backup-setup`, `mode-creator`, `how-it-works`, `screenpipe`, `owner-goals`, `request-progress`, `codex-setup`, `year-in-review-2026` | `/plugin marketplace add thedotmack/claude-mem` then `/plugin install claude-mem@thedotmack` |
+| claude-mem plugin | `mem-search`, `knowledge-agent`, `timeline-report`, `weekly-digests`, `standup`, `agent-cost-report`, `ccs-align`, `cloud-sync`, `backup-setup`, `mode-creator`, `how-it-works`, `screenpipe`, `owner-goals`, `request-progress`, `codex-setup`, `year-in-review-2026`, `gbrain`, `set-mode` | `/plugin marketplace add thedotmack/claude-mem` then `/plugin install claude-mem@thedotmack` |
 | session-report plugin (Anthropic marketplace) | `session-report` | `/plugin install session-report@claude-plugins-official` |
 | receipts plugin (Anthropic marketplace) | `receipts` | `/plugin install receipts@claude-plugins-official` |
 | claude-md-management plugin (Anthropic marketplace) | `claude-md-improver` | `/plugin install claude-md-management@claude-plugins-official` |
