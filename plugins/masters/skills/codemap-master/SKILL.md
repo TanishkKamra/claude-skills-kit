@@ -157,6 +157,7 @@ Read `reference/playbook.md` before Phase 2 and before delegating to any child. 
 |---|---|
 | learn-codebase | Repos under about 150 source files, or when the user insists. Otherwise the playbook's tiered read. |
 | smart-explore | One subsystem, or token-efficient structure reading. |
+| repo-index-trace | Where is X, or what breaks if X changes, in one call. Only when the `repo_index_trace` tool is listed and the repo is enrolled (claude-mem's opt-in index, not available on Windows). Otherwise smart-explore. |
 | pathfinder | Only for duplicated concerns or a unified-architecture proposal. "Where is X / what calls Y" goes to smart-explore + LSP or `rg`. |
 | what-the | One file or function, with the playbook's Who/What/Where/Why/When body. Never alone. |
 | feature-dev | Its code-explorer agent prompt only (`children/feature-dev/agents/code-explorer.md`). Never invoke the feature-dev skill here: it implements. |
@@ -190,6 +191,7 @@ Shown as described in the protocol (inline + the visual report page). Component 
 Not bundled: use the installed versions (see sources below).
 - `learn-codebase`
 - `smart-explore`
+- `repo-index-trace`
 - `pathfinder`
 - `what-the`
 - `feature-dev`
@@ -202,7 +204,7 @@ If a child is neither installed nor bundled, show the user its install line and 
 
 | Source | Children | Install |
 |---|---|---|
-| claude-mem plugin | `learn-codebase`, `smart-explore`, `pathfinder`, `what-the` | `/plugin marketplace add thedotmack/claude-mem` then `/plugin install claude-mem@thedotmack` |
+| claude-mem plugin | `learn-codebase`, `smart-explore`, `repo-index-trace`, `pathfinder`, `what-the` | `/plugin marketplace add thedotmack/claude-mem` then `/plugin install claude-mem@thedotmack` |
 | feature-dev plugin (Anthropic marketplace) | `feature-dev` | `/plugin install feature-dev@claude-plugins-official` |
 | audit-context-building plugin | `audit-context-building` | `/plugin marketplace add trailofbits/skills` then `/plugin install audit-context-building@trailofbits` |
 | floorplan plugin | `floorplan` | `/plugin marketplace add haydenschmitty/floorplan` then `/plugin install floorplan@floorplan` |

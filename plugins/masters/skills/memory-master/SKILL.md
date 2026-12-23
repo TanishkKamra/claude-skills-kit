@@ -171,6 +171,7 @@ Read `reference/playbook.md` before Phase 2 and before delegating to any child. 
 | diagnosing-superpowers | Only when superpowers skills are not triggering. |
 | owner-goals | The user's own priorities and open asks, with dated quotes, from prompts they typed. |
 | request-progress | Progress per request, linked to owner goals (run owner-goals first). |
+| top-of-mind | Standing rules and go-to tools that claude-mem checks on every prompt: list them, or mark, correct or remove one. Show the exact line and get a yes before each mark. For a full map of goals and rules use owner-goals. |
 
 Rules: most children need the claude-mem plugin in Claude Code; session-report and receipts only need Node. Never publish a report without the user's yes, and list the project names it contains first.
 
@@ -220,6 +221,7 @@ Not bundled: use the installed versions (see sources below).
 - `year-in-review-2026`
 - `gbrain`
 - `set-mode`
+- `top-of-mind`
 
 
 ## Safety overrides
@@ -232,7 +234,7 @@ If a child is neither installed nor bundled, show the user its install line and 
 
 | Source | Children | Install |
 |---|---|---|
-| claude-mem plugin | `mem-search`, `knowledge-agent`, `timeline-report`, `weekly-digests`, `standup`, `agent-cost-report`, `ccs-align`, `cloud-sync`, `backup-setup`, `mode-creator`, `how-it-works`, `screenpipe`, `owner-goals`, `request-progress`, `codex-setup`, `year-in-review-2026`, `gbrain`, `set-mode` | `/plugin marketplace add thedotmack/claude-mem` then `/plugin install claude-mem@thedotmack` |
+| claude-mem plugin | `mem-search`, `knowledge-agent`, `timeline-report`, `weekly-digests`, `standup`, `agent-cost-report`, `ccs-align`, `cloud-sync`, `backup-setup`, `mode-creator`, `how-it-works`, `screenpipe`, `owner-goals`, `request-progress`, `codex-setup`, `year-in-review-2026`, `gbrain`, `set-mode`, `top-of-mind` | `/plugin marketplace add thedotmack/claude-mem` then `/plugin install claude-mem@thedotmack` |
 | session-report plugin (Anthropic marketplace) | `session-report` | `/plugin install session-report@claude-plugins-official` |
 | receipts plugin (Anthropic marketplace) | `receipts` | `/plugin install receipts@claude-plugins-official` |
 | claude-md-management plugin (Anthropic marketplace) | `claude-md-improver` | `/plugin install claude-md-management@claude-plugins-official` |
