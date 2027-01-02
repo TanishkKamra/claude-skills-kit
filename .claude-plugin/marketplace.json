@@ -8,7 +8,7 @@
     {
       "name": "masters",
       "source": "./plugins/masters",
-      "version": "2026.12.31.1132",
+      "version": "2027.01.02.1729",
       "description": "16 interviewing master commands for Claude Code"
     }
   ]
